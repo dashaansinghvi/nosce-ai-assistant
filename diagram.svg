@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="520" fill="#ebe7df"/>
+<style>.b{fill:#fff;stroke:#0e0e10;stroke-width:2}.r{fill:#ff1f0f;stroke:#0e0e10;stroke-width:2}.t{font-size:15px;fill:#0e0e10;text-anchor:middle}.s{font-size:12px;fill:#444;text-anchor:middle}.w{font-size:17px;font-weight:700;fill:#fff;text-anchor:middle}.l{stroke:#0e0e10;stroke-width:2;fill:none;marker-end:url(#a)}</style>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0e0e10"/></marker></defs>
+<text x="450" y="34" class="t" style="font-size:20px;font-weight:700">Nosce: how one request moves</text>
+<rect x="40" y="60" width="200" height="60" class="b"/><text x="140" y="86" class="t">Inputs</text><text x="140" y="106" class="s">chat, WhatsApp, Telegram, mail</text>
+<rect x="350" y="60" width="200" height="60" class="r"/><text x="450" y="96" class="w">Mira (front door)</text>
+<rect x="660" y="60" width="200" height="60" class="b"/><text x="760" y="86" class="t">Ask list</text><text x="760" y="106" class="s">one row per ask</text>
+<path class="l" d="M240 90 H348"/><path class="l" d="M550 90 H658"/>
+<rect x="350" y="180" width="200" height="60" class="b"/><text x="450" y="206" class="t">Desk</text><text x="450" y="226" class="s">queue, job notes, alerts</text>
+<path class="l" d="M450 120 V178"/>
+<rect x="40" y="320" width="150" height="60" class="b"/><text x="115" y="346" class="t">Work head</text><text x="115" y="366" class="s">sites, business</text>
+<rect x="215" y="320" width="150" height="60" class="b"/><text x="290" y="346" class="t">College head</text><text x="290" y="366" class="s">classes, deadlines</text>
+<rect x="390" y="320" width="150" height="60" class="b"/><text x="465" y="346" class="t">Life head</text><text x="465" y="366" class="s">habits, money</text>
+<rect x="565" y="320" width="150" height="60" class="b"/><text x="640" y="346" class="t">Social head</text><text x="640" y="366" class="s">posts, queues</text>
+<rect x="740" y="320" width="130" height="60" class="b"/><text x="805" y="346" class="t">Tech head</text><text x="805" y="366" class="s">wakes on error</text>
+<path class="l" d="M450 240 V280 H115 V318"/><path class="l" d="M450 280 H290 V318"/><path class="l" d="M450 280 V318"/><path class="l" d="M450 280 H640 V318"/><path class="l" d="M450 280 H805 V318"/>
+<text x="450" y="272" class="s" style="text-anchor:start" dx="14">each head wakes for one job, then sleeps</text>
+<rect x="40" y="430" width="260" height="60" class="b"/><text x="170" y="456" class="t">Helpers (one task each)</text><text x="170" y="476" class="s">research, write, design, build</text>
+<rect x="320" y="430" width="260" height="60" class="b"/><text x="450" y="456" class="t">Checker</text><text x="450" y="476" class="s">proof before anything is "done"</text>
+<rect x="600" y="430" width="260" height="60" class="b"/><text x="730" y="456" class="t">Timers and logs</text><text x="730" y="476" class="s">scheduled jobs, health checks</text>
+<text x="450" y="414" class="s">every head can use these</text></svg>
